@@ -1,0 +1,971 @@
+
+/* ==========================================
+   PEMBAYARAN - LAUNDRYINDO
+========================================== */
+
+.payment-hero {
+    background: linear-gradient(115deg, #087e9f, #0d9eaa, #14b8a6);
+    border-radius: 20px;
+    padding: 32px 35px;
+    min-height: 220px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    box-shadow: 0 12px 30px rgba(8, 145, 178, .13);
+}
+
+.payment-hero::before {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border: 35px solid rgba(255, 255, 255, .08);
+    border-radius: 50%;
+    right: 90px;
+    top: -125px;
+}
+
+.payment-hero::after {
+    content: "";
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    background: rgba(255, 255, 255, .07);
+    border-radius: 50%;
+    right: -50px;
+    bottom: -110px;
+}
+
+.payment-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 480px;
+}
+
+.payment-hero-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 11px;
+    border-radius: 7px;
+    background: rgba(255, 255, 255, .17);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .6px;
+    margin-bottom: 13px;
+}
+
+.payment-hero h2 {
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1.4;
+    margin-bottom: 9px;
+}
+
+.payment-hero p {
+    font-size: 11px;
+    line-height: 1.9;
+    color: rgba(255, 255, 255, .85);
+    max-width: 400px;
+}
+
+.payment-hero-icon {
+    width: 140px;
+    height: 140px;
+    border-radius: 38px;
+    background: rgba(255, 255, 255, .15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 35px;
+    position: relative;
+    z-index: 1;
+    transform: rotate(-8deg);
+}
+
+.payment-hero-icon svg {
+    width: 76px;
+    height: 76px;
+    stroke: white;
+    stroke-width: 1.5;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* ==========================================
+   ALERT
+========================================== */
+
+.alert {
+    padding: 14px 17px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.7;
+}
+
+.alert-icon {
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    flex-shrink: 0;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.alert-success {
+    color: #0d907b;
+    background: #e8faf5;
+    border: 1px solid #c8eee3;
+}
+
+.alert-success .alert-icon {
+    background: #c9f1e5;
+}
+
+.alert-danger {
+    color: #cb5555;
+    background: #fff0f0;
+    border: 1px solid #f6d4d4;
+}
+
+.alert-danger .alert-icon {
+    background: #ffdddd;
+}
+
+/* ==========================================
+   STATISTIK PEMBAYARAN
+========================================== */
+
+.payment-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.payment-stat-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 19px;
+    box-shadow: var(--shadow);
+    min-width: 0;
+}
+
+.payment-stat-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 17px;
+}
+
+.payment-stat-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.payment-stat-icon svg {
+    width: 21px;
+    height: 21px;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.payment-stat-top span {
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+.payment-stat-card h3 {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -.8px;
+    margin-bottom: 7px;
+}
+
+.payment-stat-card > p {
+    color: var(--muted);
+    font-size: 9px;
+    line-height: 1.7;
+}
+
+.icon-red {
+    color: #e16b6b;
+    background: #fff0f0;
+}
+
+/* ==========================================
+   HEADING
+========================================== */
+
+.payment-heading {
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 6px;
+    line-height: 1.7;
+}
+
+/* ==========================================
+   FILTER
+========================================== */
+
+.payment-filter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 17px;
+}
+
+.payment-filter a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 38px;
+    padding: 0 13px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: white;
+    color: #8496a5;
+    font-size: 10px;
+    font-weight: 700;
+    transition: .2s;
+}
+
+.payment-filter a:hover {
+    border-color: #b8e6e9;
+    color: var(--primary);
+    background: #f4fcfc;
+}
+
+.payment-filter a.active {
+    color: white;
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.payment-filter a span {
+    min-width: 19px;
+    height: 19px;
+    padding: 0 5px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, .2);
+    font-size: 9px;
+}
+
+/* ==========================================
+   TABEL PEMBAYARAN
+========================================== */
+
+.payment-table-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.payment-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.payment-table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+}
+
+.payment-table thead {
+    background: #f8fbfc;
+}
+
+.payment-table th {
+    padding: 16px;
+    color: #8293a0;
+    font-size: 10px;
+    font-weight: 800;
+    text-align: left;
+    white-space: nowrap;
+    border-bottom: 1px solid var(--border);
+}
+
+.payment-table td {
+    padding: 15px 16px;
+    font-size: 10px;
+    color: #647b8c;
+    border-bottom: 1px solid #f0f4f6;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+.payment-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.payment-table tbody tr:hover {
+    background: #fbfdfe;
+}
+
+.payment-code {
+    color: var(--primary);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.customer-name {
+    display: block;
+    color: var(--text);
+    font-size: 10px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.customer-phone {
+    display: block;
+    color: var(--muted);
+    font-size: 9px;
+}
+
+.payment-price {
+    color: var(--text);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.payment-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 9px;
+    border-radius: 7px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.status-warning {
+    color: #b47b23;
+    background: #fff5df;
+}
+
+.status-success {
+    color: #0d9e88;
+    background: #e8faf5;
+}
+
+.status-danger {
+    color: #d45c5c;
+    background: #fff0f0;
+}
+
+.status-muted {
+    color: #718899;
+    background: #edf2f5;
+}
+
+.detail-button {
+    padding: 8px 13px;
+    background: #eaf8fa;
+    border: 1px solid #d7eff2;
+    border-radius: 8px;
+    color: var(--primary);
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.detail-button:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* ==========================================
+   EMPTY
+========================================== */
+
+.payment-empty {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.payment-empty-icon {
+    width: 62px;
+    height: 62px;
+    background: #eaf8fa;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 19px;
+    margin: 0 auto 15px;
+}
+
+.payment-empty-icon svg {
+    width: 29px;
+    height: 29px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.7;
+}
+
+.payment-empty h3 {
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.payment-empty p {
+    font-size: 10px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* ==========================================
+   MODAL
+========================================== */
+
+.payment-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 500;
+    background: rgba(15, 39, 53, .48);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: .25s;
+}
+
+.payment-modal-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+.payment-modal {
+    width: 100%;
+    max-width: 650px;
+    max-height: 90vh;
+    background: white;
+    border-radius: 19px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transform: translateY(15px);
+    transition: .25s;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .15);
+}
+
+.payment-modal-overlay.show .payment-modal {
+    transform: translateY(0);
+}
+
+/* MODAL HEADER */
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 25px;
+    border-bottom: 1px solid var(--border);
+    flex-shrink: 0;
+}
+
+.modal-label {
+    display: block;
+    color: var(--primary);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 7px;
+}
+
+.modal-header h2 {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.modal-header p {
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.modal-close {
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 10px;
+    background: #f3f6f8;
+    color: #738795;
+    font-size: 24px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .2s;
+}
+
+.modal-close:hover {
+    background: #fff0f0;
+    color: #d45c5c;
+}
+
+/* MODAL BODY */
+
+.modal-body {
+    padding: 23px 25px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.detail-section {
+    margin-bottom: 24px;
+}
+
+.detail-section h3,
+.previous-reason h3,
+.verification-section h3 {
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.detail-item {
+    background: #f8fbfc;
+    border: 1px solid #edf2f5;
+    border-radius: 10px;
+    padding: 12px;
+    min-width: 0;
+}
+
+.detail-item span {
+    display: block;
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.detail-item strong {
+    display: block;
+    color: var(--text);
+    font-size: 10px;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.detail-item .detail-total {
+    color: var(--primary);
+    font-size: 13px;
+}
+
+/* ==========================================
+   BUKTI PEMBAYARAN
+========================================== */
+
+.proof-container {
+    background: #f8fbfc;
+    border: 1px dashed #d9e7ed;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+}
+
+.proof-image {
+    display: block;
+    max-width: 100%;
+    max-height: 350px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 9px;
+    cursor: zoom-in;
+}
+
+.proof-caption {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 9px;
+}
+
+.proof-empty {
+    padding: 22px 10px;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+/* ==========================================
+   ALASAN PENOLAKAN
+========================================== */
+
+.previous-reason {
+    background: #fff5f5;
+    border: 1px solid #f6dddd;
+    border-radius: 11px;
+    padding: 15px;
+    margin-bottom: 22px;
+}
+
+.previous-reason h3 {
+    color: #c45c5c;
+    margin-bottom: 8px;
+}
+
+.previous-reason p {
+    color: #a65c5c;
+    font-size: 10px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   VERIFIKASI
+========================================== */
+
+.verification-section {
+    background: #f8fbfc;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 17px;
+    margin-top: 10px;
+}
+
+.verification-section > p {
+    font-size: 10px;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-top: -7px;
+    margin-bottom: 15px;
+}
+
+.reject-field {
+    margin-bottom: 15px;
+}
+
+.reject-field label {
+    display: block;
+    font-size: 10px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.reject-field label span {
+    color: #dc6262;
+}
+
+.reject-field textarea {
+    width: 100%;
+    min-height: 90px;
+    resize: vertical;
+    border: 1px solid #e3eaef;
+    background: white;
+    border-radius: 9px;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 10px;
+    color: var(--text);
+    outline: none;
+    transition: .2s;
+}
+
+.reject-field textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(8, 145, 178, .08);
+}
+
+.reject-field textarea::placeholder {
+    color: #a7b4be;
+}
+
+.reject-field small {
+    display: block;
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 9px;
+    line-height: 1.7;
+}
+
+/* ==========================================
+   BUTTON AKSI
+========================================== */
+
+.verification-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.verification-actions button {
+    min-height: 43px;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.verification-actions svg {
+    width: 16px;
+    height: 16px;
+    stroke: currentColor;
+    stroke-width: 2;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.reject-button {
+    background: #fff0f0;
+    color: #d45c5c;
+    border: 1px solid #f5dada;
+}
+
+.reject-button:hover,
+.reject-button.selected {
+    background: #d45c5c;
+    color: white;
+    border-color: #d45c5c;
+}
+
+.approve-button {
+    background: #0d9e88;
+    color: white;
+    border: 1px solid #0d9e88;
+}
+
+.approve-button:hover {
+    background: #087f6e;
+    border-color: #087f6e;
+}
+
+/* ==========================================
+   RESPONSIVE TABLET
+========================================== */
+
+@media (max-width: 1100px) {
+
+    .payment-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 1000px) {
+
+    .payment-hero-icon {
+        margin-right: 5px;
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE MOBILE
+========================================== */
+
+@media (max-width: 700px) {
+
+    .payment-hero {
+        min-height: 195px;
+        padding: 24px 21px;
+        border-radius: 17px;
+    }
+
+    .payment-hero h2 {
+        font-size: 20px;
+    }
+
+    .payment-hero p {
+        font-size: 10px;
+        max-width: 290px;
+    }
+
+    .payment-hero-icon {
+        width: 85px;
+        height: 85px;
+        border-radius: 24px;
+        margin-right: 0;
+        flex-shrink: 0;
+    }
+
+    .payment-hero-icon svg {
+        width: 48px;
+        height: 48px;
+    }
+
+    .payment-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 11px;
+    }
+
+    .payment-stat-card {
+        padding: 15px;
+    }
+
+    .payment-stat-top {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 9px;
+        margin-bottom: 13px;
+    }
+
+    .payment-stat-top span {
+        font-size: 9px;
+    }
+
+    .payment-stat-card h3 {
+        font-size: 24px;
+    }
+
+    .payment-stat-card > p {
+        font-size: 9px;
+    }
+
+    .payment-filter {
+        gap: 7px;
+    }
+
+    .payment-filter a {
+        min-height: 36px;
+        padding: 0 10px;
+        font-size: 9px;
+    }
+
+    .payment-table-card {
+        border-radius: 13px;
+    }
+
+    .payment-table-wrapper {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .payment-modal-overlay {
+        padding: 10px;
+        align-items: center;
+    }
+
+    .payment-modal {
+        max-height: 94vh;
+        border-radius: 15px;
+    }
+
+    .modal-header {
+        padding: 18px;
+    }
+
+    .modal-body {
+        padding: 18px;
+    }
+
+    .footer {
+        margin-bottom: 15px;
+    }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 400px) {
+
+    .payment-hero-icon {
+        display: none;
+    }
+
+    .payment-hero-content {
+        max-width: 100%;
+    }
+
+    .payment-hero {
+        min-height: 185px;
+    }
+
+    .payment-stat-card {
+        padding: 13px;
+    }
+
+    .payment-stat-card h3 {
+        font-size: 22px;
+    }
+
+    .payment-stat-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .payment-filter {
+        gap: 6px;
+    }
+
+    .payment-filter a {
+        padding: 0 9px;
+        font-size: 8px;
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .verification-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-header h2 {
+        font-size: 16px;
+    }
+
+}

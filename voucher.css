@@ -1,0 +1,665 @@
+/* ==========================================
+   VOUCHER LAUNDRYINDO
+   Mengikuti desain home.css
+========================================== */
+
+/* ALERT */
+
+.alert {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 14px 17px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 22px;
+    border: 1px solid transparent;
+}
+
+.alert span {
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.alert-success {
+    background: #eafaf4;
+    color: #0d987d;
+    border-color: #d1f2e7;
+}
+
+.alert-success span {
+    background: #d0f4e7;
+}
+
+.alert-error {
+    background: #fff1f1;
+    color: #d45c5c;
+    border-color: #f8dddd;
+}
+
+.alert-error span {
+    background: #ffdddd;
+}
+
+/* VOUCHER STATISTICS */
+
+.voucher-stats {
+    margin-bottom: 30px;
+}
+
+/* FORM CARD */
+
+.voucher-form-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+}
+
+.form-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding-bottom: 21px;
+    border-bottom: 1px solid #edf2f5;
+    margin-bottom: 23px;
+}
+
+.form-heading-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    background: #eaf8fa;
+}
+
+.form-heading-icon svg {
+    width: 21px;
+    height: 21px;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    fill: none;
+    stroke-linecap: round;
+}
+
+.form-card-heading h3 {
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.form-card-heading p {
+    font-size: 10px;
+    color: var(--muted);
+}
+
+/* FORM GRID */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.form-group label {
+    font-size: 11px;
+    font-weight: 800;
+    color: #526b7c;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 46px;
+    padding: 0 13px;
+    border: 1px solid #e3ebef;
+    border-radius: 10px;
+    background: #fbfdfe;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    outline: none;
+    transition: .2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--primary);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(8, 145, 178, .08);
+}
+
+.form-group input::placeholder {
+    color: #a5b3bd;
+    font-weight: 500;
+}
+
+.form-group input:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+.form-group small {
+    font-size: 9px;
+    color: #93a3ae;
+    line-height: 1.6;
+}
+
+/* FORM BOTTOM */
+
+.form-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+    padding-top: 21px;
+    border-top: 1px solid #edf2f5;
+}
+
+.form-bottom p {
+    color: #8496a5;
+    font-size: 10px;
+    line-height: 1.8;
+    max-width: 420px;
+}
+
+.form-bottom p span {
+    color: var(--primary);
+    font-weight: 800;
+    margin-right: 4px;
+}
+
+.btn-create {
+    min-height: 45px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #0891b2, #14b8a6);
+    color: white;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    cursor: pointer;
+    white-space: nowrap;
+    box-shadow: 0 5px 14px rgba(8, 145, 178, .15);
+    transition: .2s;
+}
+
+.btn-create:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(8, 145, 178, .2);
+}
+
+.btn-create svg {
+    width: 17px;
+    height: 17px;
+    stroke: currentColor;
+    stroke-width: 2;
+    fill: none;
+    stroke-linecap: round;
+}
+
+/* LIST HEADING */
+
+.voucher-list-heading {
+    margin-top: 5px;
+    align-items: center;
+}
+
+.voucher-list-heading h2 {
+    margin-bottom: 5px;
+}
+
+.voucher-list-heading p {
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.total-voucher {
+    background: #eaf8fa;
+    color: var(--primary);
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+/* VOUCHER LIST */
+
+.voucher-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.voucher-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 19px 21px;
+    box-shadow: var(--shadow);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    transition: .2s;
+}
+
+.voucher-card:hover {
+    border-color: #cde9ee;
+}
+
+.voucher-card-main {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    min-width: 0;
+    flex: 1;
+}
+
+.voucher-ticket-icon {
+    width: 47px;
+    height: 47px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf8fa;
+    color: var(--primary);
+    border-radius: 13px;
+}
+
+.voucher-ticket-icon svg {
+    width: 23px;
+    height: 23px;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.voucher-info {
+    min-width: 0;
+}
+
+.voucher-code-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+}
+
+.voucher-code-row h3 {
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .3px;
+}
+
+.voucher-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 9px;
+    border-radius: 6px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.voucher-active {
+    background: #e8faf5;
+    color: #0d9e88;
+}
+
+.voucher-pending {
+    background: #fff5df;
+    color: #b47b23;
+}
+
+.voucher-expired {
+    background: #fff0f0;
+    color: #d45c5c;
+}
+
+.voucher-inactive {
+    background: #eef2f5;
+    color: #788b98;
+}
+
+.voucher-discount {
+    color: var(--primary);
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -.5px;
+    margin-bottom: 8px;
+}
+
+.voucher-description {
+    color: #8799a5;
+    font-size: 10px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.voucher-description strong {
+    color: #536e7e;
+    font-weight: 800;
+}
+
+.description-dot {
+    margin: 0 5px;
+    color: #c0cbd2;
+}
+
+.voucher-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.voucher-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #92a1ac;
+    font-size: 9px;
+    line-height: 1.7;
+}
+
+.voucher-meta svg {
+    width: 13px;
+    height: 13px;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    fill: none;
+    flex-shrink: 0;
+}
+
+/* ACTION */
+
+.voucher-card-action {
+    flex-shrink: 0;
+}
+
+.voucher-card-action form {
+    margin: 0;
+}
+
+.btn-toggle {
+    min-height: 37px;
+    padding: 0 13px;
+    border: none;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn-toggle:hover {
+    transform: translateY(-1px);
+}
+
+.btn-disable {
+    color: #d45c5c;
+    background: #fff0f0;
+}
+
+.btn-disable:hover {
+    background: #ffe2e2;
+}
+
+.btn-enable {
+    color: #0d9e88;
+    background: #e8faf5;
+}
+
+.btn-enable:hover {
+    background: #d5f5e9;
+}
+
+/* EMPTY STATE */
+
+.voucher-list .empty-orders {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+    .voucher-form-card {
+        padding: 22px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .voucher-form-card {
+        padding: 18px;
+        border-radius: 14px;
+    }
+
+    .form-card-heading {
+        padding-bottom: 17px;
+        margin-bottom: 19px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .form-group input,
+    .form-group select {
+        height: 45px;
+        font-size: 11px;
+    }
+
+    .form-bottom {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .form-bottom p {
+        max-width: 100%;
+    }
+
+    .btn-create {
+        width: 100%;
+        height: 46px;
+    }
+
+    .voucher-card {
+        padding: 16px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        border-radius: 13px;
+    }
+
+    .voucher-card-main {
+        gap: 11px;
+    }
+
+    .voucher-ticket-icon {
+        width: 41px;
+        height: 41px;
+        border-radius: 11px;
+    }
+
+    .voucher-ticket-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .voucher-code-row {
+        gap: 7px;
+    }
+
+    .voucher-code-row h3 {
+        font-size: 12px;
+    }
+
+    .voucher-discount {
+        font-size: 18px;
+    }
+
+    .voucher-description {
+        font-size: 9px;
+    }
+
+    .voucher-meta {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .voucher-card-action {
+        padding-top: 13px;
+        border-top: 1px solid #edf2f5;
+    }
+
+    .btn-toggle {
+        width: 100%;
+        height: 40px;
+    }
+
+    .voucher-list-heading {
+        align-items: center;
+    }
+
+    .total-voucher {
+        font-size: 9px;
+        padding: 7px 9px;
+    }
+
+    .alert {
+        font-size: 10px;
+        line-height: 1.7;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+
+    .voucher-form-card {
+        padding: 15px;
+    }
+
+    .form-card-heading h3 {
+        font-size: 12px;
+    }
+
+    .form-card-heading p {
+        font-size: 9px;
+    }
+
+    .voucher-card {
+        padding: 13px;
+    }
+
+    .voucher-meta span {
+        font-size: 8px;
+    }
+
+    .voucher-list-heading h2 {
+        font-size: 13px;
+    }
+
+    .voucher-list-heading p {
+        font-size: 9px;
+    }
+
+}
+
+/* ==========================================
+   TOMBOL AKSI VOUCHER
+========================================== */
+
+.voucher-action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.voucher-action-buttons form {
+    margin: 0;
+}
+
+.btn-delete {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: #d45c5c;
+    background: #fff0f0;
+}
+
+.btn-delete:hover {
+    background: #ffe2e2;
+}
+
+.btn-delete svg {
+    width: 14px;
+    height: 14px;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .voucher-action-buttons {
+        width: 100%;
+    }
+
+    .voucher-action-buttons form {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .voucher-action-buttons .btn-toggle {
+        width: 100%;
+    }
+
+}

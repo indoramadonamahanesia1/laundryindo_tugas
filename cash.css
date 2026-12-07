@@ -1,0 +1,742 @@
+/* ==========================================
+   CASH PAGE - LAUNDRYINDO
+   Mengikuti desain home.css
+========================================== */
+
+/* HERO */
+
+.cash-hero {
+    background: linear-gradient(115deg, #087e9f, #0d9eaa, #14b8a6);
+    border-radius: 20px;
+    padding: 32px 35px;
+    min-height: 215px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    box-shadow: 0 12px 30px rgba(8, 145, 178, .13);
+}
+
+.cash-hero::before {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border: 35px solid rgba(255, 255, 255, .08);
+    border-radius: 50%;
+    right: 90px;
+    top: -125px;
+}
+
+.cash-hero::after {
+    content: "";
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    background: rgba(255, 255, 255, .07);
+    border-radius: 50%;
+    right: -50px;
+    bottom: -110px;
+}
+
+.cash-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 500px;
+}
+
+.cash-hero-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 11px;
+    border-radius: 7px;
+    background: rgba(255, 255, 255, .17);
+    font-size: 10px;
+    font-weight: 800;
+    margin-bottom: 13px;
+    letter-spacing: .3px;
+}
+
+.cash-hero h2 {
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1.4;
+    margin-bottom: 9px;
+}
+
+.cash-hero p {
+    font-size: 11px;
+    line-height: 1.9;
+    color: rgba(255, 255, 255, .85);
+    max-width: 420px;
+}
+
+.cash-hero-icon {
+    width: 140px;
+    height: 140px;
+    border-radius: 38px;
+    background: rgba(255, 255, 255, .15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 35px;
+    position: relative;
+    z-index: 1;
+    transform: rotate(-8deg);
+    flex-shrink: 0;
+}
+
+.cash-hero-icon svg {
+    width: 76px;
+    height: 76px;
+    stroke: white;
+    stroke-width: 1.5;
+    fill: none;
+}
+
+
+/* ==========================================
+   ALERT
+========================================== */
+
+.cash-alert {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 15px 17px;
+    border-radius: 13px;
+    margin-bottom: 22px;
+    border: 1px solid transparent;
+    animation: alertFade .3s ease;
+}
+
+@keyframes alertFade {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cash-alert .alert-icon {
+    width: 39px;
+    height: 39px;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.cash-alert svg {
+    width: 20px;
+    height: 20px;
+    stroke: currentColor;
+    stroke-width: 2;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.cash-alert strong {
+    display: block;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.cash-alert p {
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.success-alert {
+    background: #eafaf3;
+    border-color: #d4f2e3;
+    color: #0d9471;
+}
+
+.success-alert .alert-icon {
+    background: #d5f5e7;
+}
+
+.success-alert p {
+    color: #438b73;
+}
+
+.error-alert {
+    background: #fff1f1;
+    border-color: #f8dddd;
+    color: #d45c5c;
+}
+
+.error-alert .alert-icon {
+    background: #ffe1e1;
+}
+
+.error-alert p {
+    color: #a96c6c;
+}
+
+
+/* ==========================================
+   FORM CARD
+========================================== */
+
+.cash-form-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+}
+
+.cash-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding-bottom: 21px;
+    border-bottom: 1px solid #f0f4f6;
+    margin-bottom: 22px;
+}
+
+.cash-heading-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 13px;
+    background: #e8f7fb;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.cash-heading-icon svg {
+    width: 22px;
+    height: 22px;
+    stroke: currentColor;
+    stroke-width: 2;
+    fill: none;
+    stroke-linecap: round;
+}
+
+.cash-card-heading h3 {
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.cash-card-heading p {
+    font-size: 10px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.cash-form {
+    display: flex;
+    align-items: flex-end;
+    gap: 18px;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 0;
+}
+
+.form-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--text);
+    margin-bottom: 9px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 46px;
+    padding: 0 14px;
+    border: 1px solid #e2ebef;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text);
+    background: #fbfdfe;
+    transition: .2s;
+}
+
+.form-group input:focus {
+    border-color: var(--primary);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(8, 145, 178, .08);
+}
+
+.form-group small {
+    display: block;
+    font-size: 9px;
+    color: var(--muted);
+    margin-top: 8px;
+    line-height: 1.7;
+}
+
+.generate-button {
+    height: 46px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #0891b2, #14b8a6);
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: .25s;
+    box-shadow: 0 5px 13px rgba(8, 145, 178, .15);
+}
+
+.generate-button svg {
+    width: 17px;
+    height: 17px;
+    stroke: currentColor;
+    stroke-width: 2;
+    fill: none;
+    stroke-linecap: round;
+}
+
+.generate-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 17px rgba(8, 145, 178, .22);
+}
+
+.generate-button:active {
+    transform: scale(.97);
+}
+
+
+/* ==========================================
+   GENERATED CODES
+========================================== */
+
+.generated-heading {
+    margin-top: 5px;
+}
+
+.generated-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 23px;
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+}
+
+.generated-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 21px;
+}
+
+.generated-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #e8faf5;
+    color: #0eaa91;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.generated-icon svg {
+    width: 21px;
+    height: 21px;
+    stroke: currentColor;
+    stroke-width: 2;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.generated-info h3 {
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.generated-info p {
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.codes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+}
+
+.code-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    min-width: 0;
+    padding: 13px 14px;
+    border: 1px solid #e8eff3;
+    background: #f8fbfc;
+    border-radius: 11px;
+    transition: .2s;
+}
+
+.code-item:hover {
+    border-color: #b8e5e9;
+    background: #f1fafb;
+}
+
+.code-value {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .5px;
+    overflow-wrap: anywhere;
+}
+
+.copy-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 7px 10px;
+    border: none;
+    border-radius: 7px;
+    background: #e5f5f8;
+    color: var(--primary);
+    font-family: inherit;
+    font-size: 9px;
+    font-weight: 800;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: .2s;
+}
+
+.copy-button svg {
+    width: 13px;
+    height: 13px;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    fill: none;
+}
+
+.copy-button:hover {
+    background: #d5eef2;
+}
+
+.copy-button.copied {
+    background: #e1f8ee;
+    color: #0d9e72;
+}
+
+
+/* ==========================================
+   HISTORY
+========================================== */
+
+.history-heading {
+    margin-top: 5px;
+}
+
+.history-heading>div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.history-heading p {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.cash-history-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.history-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.cash-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 720px;
+}
+
+.cash-table thead {
+    background: #f8fbfc;
+}
+
+.cash-table th {
+    padding: 16px;
+    color: #8293a0;
+    font-size: 10px;
+    font-weight: 800;
+    text-align: left;
+    white-space: nowrap;
+    border-bottom: 1px solid var(--border);
+}
+
+.cash-table td {
+    padding: 16px;
+    font-size: 10px;
+    color: #647b8c;
+    border-bottom: 1px solid #f0f4f6;
+    white-space: nowrap;
+}
+
+.cash-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.cash-table tbody tr:hover {
+    background: #fbfdfe;
+}
+
+.history-code {
+    color: var(--primary);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .3px;
+}
+
+.cash-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 9px;
+    border-radius: 7px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.cash-status.available {
+    color: #0d9e75;
+    background: #e8faf5;
+}
+
+.cash-status.used {
+    color: #b47b23;
+    background: #fff5e8;
+}
+
+
+/* ==========================================
+   EMPTY STATE
+========================================== */
+
+.empty-cell {
+    white-space: normal !important;
+    padding: 0 !important;
+}
+
+.cash-empty {
+    text-align: center;
+    padding: 42px 20px;
+}
+
+.cash-empty-icon {
+    width: 58px;
+    height: 58px;
+    background: #eaf8fa;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    margin: 0 auto 14px;
+}
+
+.cash-empty-icon svg {
+    width: 26px;
+    height: 26px;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    fill: none;
+}
+
+.cash-empty h3 {
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 7px;
+    color: var(--text);
+}
+
+.cash-empty p {
+    font-size: 10px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .cash-hero-icon {
+        margin-right: 5px;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 700px) {
+
+    .cash-hero {
+        min-height: 195px;
+        padding: 24px 21px;
+        border-radius: 17px;
+    }
+
+    .cash-hero h2 {
+        font-size: 20px;
+    }
+
+    .cash-hero p {
+        font-size: 10px;
+        max-width: 290px;
+    }
+
+    .cash-hero-icon {
+        width: 85px;
+        height: 85px;
+        border-radius: 24px;
+        margin-right: 0;
+    }
+
+    .cash-hero-icon svg {
+        width: 48px;
+        height: 48px;
+    }
+
+    .cash-form-card {
+        padding: 19px;
+    }
+
+    .cash-form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 17px;
+    }
+
+    .generate-button {
+        width: 100%;
+    }
+
+    .generated-card {
+        padding: 19px;
+    }
+
+    .codes {
+        grid-template-columns: 1fr;
+    }
+
+    .code-item {
+        padding: 12px;
+    }
+
+    .cash-alert {
+        padding: 13px;
+    }
+
+    .cash-history-card {
+        border-radius: 13px;
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 400px) {
+
+    .cash-hero-icon {
+        display: none;
+    }
+
+    .cash-hero-content {
+        max-width: 100%;
+    }
+
+    .cash-hero {
+        min-height: 185px;
+    }
+
+    .cash-form-card {
+        padding: 16px;
+    }
+
+    .cash-card-heading {
+        gap: 10px;
+    }
+
+    .cash-card-heading h3 {
+        font-size: 12px;
+    }
+
+    .cash-card-heading p {
+        font-size: 9px;
+    }
+
+    .generated-card {
+        padding: 16px;
+    }
+
+    .generated-info {
+        align-items: flex-start;
+    }
+
+    .generated-info p {
+        font-size: 9px;
+    }
+
+    .copy-button {
+        padding: 7px 8px;
+    }
+
+}
